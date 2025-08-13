@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='big5'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="OracleSchemaExport.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="ConnectionString" Type="System.String" Scope="User">
+      <Value Profile="(Default)">DATA SOURCE=localhost:1521/orcl;USER ID=帳號;PASSWORD=密碼;PERSIST SECURITY INFO=True;</Value>
+    </Setting>
+    <Setting Name="TableName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">CUS%</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
